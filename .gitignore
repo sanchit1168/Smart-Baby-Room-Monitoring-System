@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Build / PlatformIO / Arduino
+.pio/
+build/
+# Secrets (Blynk tokens, Wi-Fi credentials)
+secrets.h
+.env
